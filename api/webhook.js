@@ -5,8 +5,8 @@ export default async function handler(req, res) {
 
   const orderData = req.body;
 
-  const username = "YOUR_USERNAME";
-  const password = "YOUR_PASSWORD";
+  const username = "fw_api_h3osn5lvsdeniz2zpoat@fourthwall.com";
+  const password = "Ye0C8pRvdxt5k5N55eKEIxvnlaCBDmT0iGo4jcgW";
   const base64Credentials = Buffer.from(`${username}:${password}`).toString('base64');
 
   try {
